@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leonel Alberto Ospina | Programador & Profesional en Tecnología</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <style>
         * {
             margin: 0;
@@ -56,7 +59,7 @@
         }
 
         .contenedor {
-            max-width: 900px;
+            max-width: 1200px;
             margin: 0 auto;
             padding: 2rem;
         }
@@ -85,6 +88,132 @@
             padding: 2rem;
             border-radius: 12px;
             box-shadow: var(--sombra);
+            text-transform: none;
+        }
+
+        .perfil-presentacion {
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .imagen-perfil {
+            border: 4px solid white;
+            border-radius: 50%;
+            box-shadow: var(--sombra);
+            flex: 0 0 180px;
+            height: 180px;
+            object-fit: cover;
+            object-position: center 20%;
+            width: 180px;
+        }
+
+        .perfil-presentacion h2 {
+            color: var(--color-primario);
+            font-size: 1.8rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .perfil-presentacion p + p {
+            margin-top: 0.4rem;
+        }
+
+        .sobre-mi-contenido {
+            align-items: start;
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: 260px minmax(0, 1fr);
+        }
+
+        .datos-autor {
+            background: #f0f9f8;
+            border-left: 4px solid var(--color-destacado);
+        }
+
+        .datos-autor h3 {
+            color: var(--color-primario);
+            margin: 0 0 0.8rem;
+        }
+
+        .lista-contacto {
+            display: grid;
+            gap: 0.75rem;
+            list-style: none;
+        }
+
+        .lista-contacto li {
+            align-items: flex-start;
+            display: flex;
+            gap: 0.5rem;
+            overflow-wrap: anywhere;
+        }
+
+        .lista-contacto i {
+            color: var(--color-primario);
+            flex: 0 0 1rem;
+            margin-top: 0.3rem;
+            text-align: center;
+        }
+
+        .lista-contacto a {
+            color: var(--color-primario);
+            overflow-wrap: anywhere;
+        }
+
+        .lista-contacto li.red-social {
+            display: block;
+        }
+
+        .boton-red-social {
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid #dcebea;
+            border-radius: 8px;
+            color: var(--color-primario);
+            display: flex;
+            gap: 0.75rem;
+            min-height: 3.25rem;
+            padding: 0.65rem 0.75rem;
+            text-decoration: none;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .boton-red-social:hover,
+        .boton-red-social:focus-visible {
+            background: #e8f4f3;
+            border-color: var(--color-secundario);
+        }
+
+        .boton-red-social > i {
+            flex: 0 0 1.25rem;
+            font-size: 1.2rem;
+            margin-top: 0;
+        }
+
+        .boton-red-social span {
+            display: grid;
+            line-height: 1.35;
+            min-width: 0;
+        }
+
+        .boton-red-social small {
+            overflow-wrap: anywhere;
+        }
+
+        .contenido-sobre-mi {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .contenido-sobre-mi > p {
+            text-align: justify;
+        }
+
+        .contenido-sobre-mi > p + p {
+            margin-top: 1.1rem;
         }
 
         .afiliacion {
@@ -95,61 +224,92 @@
             margin-top: 1rem;
         }
 
-        .formacion-item {
+        .certificaciones-controles {
+            align-items: end;
+            display: flex;
+            gap: 1rem;
+            justify-content: space-between;
             margin-bottom: 1rem;
-            padding-left: 1rem;
-            border-left: 3px solid var(--color-acento);
         }
 
-        .cert-grid {
+        .certificaciones-busqueda {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-            gap: 0.8rem;
-            margin-top: 0.8rem;
+            flex: 1;
+            gap: 0.35rem;
+            max-width: 32rem;
         }
 
-        .cert-item {
-            background: #f0f9f8;
-            padding: 0.8rem 1rem;
-            border-radius: 8px;
-            border-left: 3px solid var(--color-acento);
-            transition: transform 0.2s ease;
+        .certificaciones-busqueda input {
+            border: 1px solid #cbd9dc;
+            border-radius: 6px;
+            font: inherit;
+            padding: 0.65rem 0.8rem;
         }
 
-        .cert-item:hover {
-            transform: translateY(-3px);
+        .certificaciones-busqueda input:focus-visible {
+            border-color: var(--color-secundario);
+            outline: 2px solid rgba(21, 152, 149, 0.25);
         }
 
-        .cert-nombre {
-            font-weight: 600;
+        .certificaciones-resultados {
+            color: #555555;
             font-size: 0.9rem;
-            color: var(--color-primario);
+            margin: 0;
         }
 
-        .cert-emisor {
-            font-size: 0.8rem;
-            color: #666;
-            margin-top: 0.25rem;
+        .tabla-certificaciones-contenedor {
+            overflow-x: auto;
         }
 
-        .cert-vencido {
-            border-left-color: #e74c3c;
-            background: #fef5f5;
+        .tabla-certificaciones {
+            border-collapse: collapse;
+            min-width: 680px;
+            text-transform: uppercase;
+            width: 100%;
         }
 
-        .etiqueta {
-            display: inline-block;
-            font-size: 0.7rem;
-            padding: 0.15rem 0.5rem;
-            border-radius: 0.8rem;
+        .tabla-certificaciones caption {
+            font-weight: 700;
+            padding: 0 0 0.75rem;
+            text-align: left;
+        }
+
+        .tabla-certificaciones th,
+        .tabla-certificaciones td {
+            border-bottom: 1px solid #dce5e7;
+            padding: 0.8rem 0.9rem;
+            text-align: left;
+        }
+
+        .tabla-certificaciones thead {
+            background: var(--color-primario);
+            color: #ffffff;
+        }
+
+        .tabla-certificaciones th button {
+            align-items: center;
+            background: transparent;
+            border: 0;
+            color: inherit;
+            cursor: pointer;
+            display: flex;
+            font: inherit;
+            justify-content: space-between;
+            text-align: left;
+            width: 100%;
+        }
+
+        .tabla-certificaciones th button:focus-visible {
+            outline: 2px solid #ffffff;
+            outline-offset: 3px;
+        }
+
+        .tabla-certificaciones tbody tr:nth-child(even) {
+            background: #f0f9f8;
+        }
+
+        .tabla-certificaciones tbody tr:hover {
             background: #e3f2f1;
-            color: var(--color-secundario);
-            margin-left: 0.4rem;
-        }
-
-        .vencido {
-            background: #fee;
-            color: #c33;
         }
 
         footer {
@@ -158,6 +318,12 @@
             text-align: center;
             padding: 2rem;
             margin-top: 2rem;
+        }
+
+        @media (max-width: 800px) {
+            .sobre-mi-contenido {
+                grid-template-columns: 1fr;
+            }
         }
 
         @media (max-width: 600px) {
@@ -170,128 +336,211 @@
             .tarjeta {
                 padding: 1.2rem;
             }
-            .cert-grid {
-                grid-template-columns: 1fr;
+            .menu-principal {
+                flex-wrap: wrap;
+                justify-content: center;
+                overflow: visible;
+            }
+            .imagen-perfil {
+                flex-basis: 140px;
+                height: 140px;
+                width: 140px;
+            }
+            .certificaciones-controles {
+                align-items: stretch;
+                flex-direction: column;
+                gap: 0.5rem;
             }
         }
     </style>
 </head>
 <body>
 
-    <header>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
         <div class="contenedor-header">
-            <h1>Leonel Alberto Ospina</h1>
-            <p class="subtitulo">Programador | Tecnólogo en Negociación Internacional</p>
-            <p class="ubicacion">📍 Medellín, Colombia</p>
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE | DIFERENTE</p>
         </div>
     </header>
 
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
     <main class="contenedor">
+        <section class="perfil-presentacion tarjeta" aria-label="Perfil de Leonel Ospina">
+            <img class="imagen-perfil" src="img/Leonel_Ospina.jfif" alt="Retrato de Leonel Ospina">
+            <div>
+                <h2>Leonel Alberto Ospina</h2>
+            </div>
+        </section>
+
         <!-- Sobre mí -->
-        <section>
+        <section class="sobre-mi">
             <h2>Sobre mí</h2>
-            <div class="tarjeta">
-                <p>Soy programador en ejercicio y Tecnólogo en Negociación Internacional, una combinación que me permite ver el desarrollo de software desde una perspectiva integral: entiendo tanto la lógica técnica como el valor estratégico de las soluciones que construyo.</p>
-                <br>
-                <p>Actualmente estoy cursando la Técnica Auxiliar en Desarrollo de Software y Aplicaciones, con el objetivo de profundizar y fortalecer mis competencias técnicas y seguir creciendo profesionalmente.</p>
-                <br>
-                <p>Mi enfoque se centra en crear soluciones digitales seguras, funcionales y alineadas con las necesidades reales de las personas y organizaciones. Creo firmemente que la tecnología debe ser accesible, segura y útil para todos.</p>
-                
-                <div class="afiliacion">
-                    <strong>🌐 Miembro de Internet Society</strong>
-                    <p style="margin-top: 0.5rem; font-size: 0.95rem;">Comprometido con la construcción de una Internet abierta, segura y accesible para todos.</p>
-                </div>
-            </div>
-        </section>
+            <div class="sobre-mi-contenido">
+                <aside class="tarjeta datos-autor" aria-labelledby="titulo-contacto">
+                    <h3 id="titulo-contacto"><i class="fa-solid fa-address-card" aria-hidden="true"></i> CONTACTO</h3>
+                    <ul class="lista-contacto">
+                        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span><strong>TELÉFONO:</strong> <a href="tel:+573104905417">(57) 310 490 54 17</a></span></li>
+                        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><strong>EMAIL:</strong> <a href="mailto:eldiariodeunprogramador@gmail.com">eldiariodeunprogramador@gmail.com</a></span></li>
+                        <li class="red-social"><a class="boton-red-social" href="https://github.com/Eldiariodeunprogramador" target="_blank" rel="noopener noreferrer" aria-label="GitHub: Eldiariodeunprogramador"><i class="fa-brands fa-github" aria-hidden="true"></i><span><strong>GITHUB</strong><small>Eldiariodeunprogramador</small></span></a></li>
+                        <li class="red-social"><a class="boton-red-social" href="https://www.facebook.com/leonel.ospina.92" target="_blank" rel="noopener noreferrer" aria-label="Facebook: leonel.ospina.92"><i class="fa-brands fa-facebook" aria-hidden="true"></i><span><strong>FACEBOOK</strong><small>leonel.ospina.92</small></span></a></li>
+                        <li class="red-social"><a class="boton-red-social" href="https://www.linkedin.com/in/eldiariode-unprogramador-384201338/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn: eldiariode-unprogramador"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span><strong>LINKEDIN</strong><small>eldiariode-unprogramador</small></span></a></li>
+                        <li class="red-social"><a class="boton-red-social" href="https://www.instagram.com/lospinare/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: lospinare"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span><strong>INSTAGRAM</strong><small>lospinare</small></span></a></li>
+                    </ul>
+                </aside>
+                <div class="tarjeta contenido-sobre-mi">
+                    <p>Leonel Alberto Ospina Restrepo es tecnólogo en Negociación Internacional y actualmente se encuentra en formación como Técnico Laboral en Auxiliar de Desarrollo de Software y Aplicaciones. Su interés profesional se orienta hacia la investigación, la innovación tecnológica y el desarrollo de soluciones digitales, con especial atención al análisis de problemáticas, la generación de conocimiento y la aplicación de herramientas tecnológicas en diferentes contextos organizacionales y sociales.</p>
+                    <p>Su formación integra una perspectiva empresarial y tecnológica que le permite abordar situaciones desde el análisis, la identificación de oportunidades de mejora y la búsqueda de soluciones fundamentadas. Tiene especial interés en la investigación aplicada al desarrollo de software, las tecnologías de la información, los sistemas de gestión empresarial, las bases de datos y la transformación digital.</p>
+                    <p>Se encuentra en un proceso continuo de aprendizaje, exploración y fortalecimiento de competencias investigativas, orientadas a la formulación de preguntas, la revisión documental, el análisis de información, la experimentación y el desarrollo de proyectos tecnológicos.</p>
+                    <p>Su propósito profesional es participar en iniciativas de investigación, desarrollo e innovación (I+D+i), contribuyendo a la construcción de conocimiento y al diseño de soluciones tecnológicas que respondan a necesidades reales de la sociedad y las organizaciones.</p>
 
-        <!-- Formación -->
-        <section>
-            <h2>Formación Académica</h2>
-            <div class="tarjeta">
-                <div class="formacion-item">
-                    <h3>Tecnólogo en Negociación Internacional</h3>
-                    <p>Formación en gestión, comercio y relaciones internacionales.</p>
+                    <div class="afiliacion">
+                        <strong>🌐 Miembro de Internet Society</strong>
+                        <p style="margin-top: 0.5rem; font-size: 0.95rem;">Comprometido con la construcción de una Internet abierta, segura y accesible para todos.</p>
+                    </div>
                 </div>
-                <div class="formacion-item">
-                    <h3>Técnica Auxiliar en Desarrollo de Software y Aplicaciones</h3>
-                    <p>En curso — profundización en programación, desarrollo de aplicaciones y buenas prácticas de software.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Enfoque Profesional -->
-        <section>
-            <h2>Enfoque Profesional</h2>
-            <div class="tarjeta">
-                <p>💻 <strong>Desarrollo de software:</strong> construyo aplicaciones y soluciones digitales con buenas prácticas y enfoque en seguridad.</p>
-                <br>
-                <p>🔐 <strong>Seguridad digital:</strong> conocimientos sólidos en ciberseguridad, gestión de vulnerabilidades y respuesta ante incidentes.</p>
-                <br>
-                <p>🌍 <strong>Visión estratégica:</strong> combino el desarrollo técnico con la comprensión de objetivos de negocio, gestión de riesgos y cumplimiento normativo.</p>
             </div>
         </section>
 
         <!-- Certificaciones y Distintivos -->
         <section>
-            <h2>Certificaciones y Distintivos</h2>
+            <h2><i class="fa-solid fa-certificate" aria-hidden="true"></i> CERTIFICACIONES Y DISTINTIVOS</h2>
             <div class="tarjeta">
-                
-                <!-- IBM SkillsBuild -->
-                <h3>🔵 IBM SkillsBuild</h3>
-                <div class="cert-grid">
-                    <div class="cert-item"><div class="cert-nombre">IBM SkillsBuild Cybersecurity Certificate</div><div class="cert-emisor">IBM SkillsBuild • Dic 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Incident Response and Systems Forensics</div><div class="cert-emisor">IBM SkillsBuild • Dic 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Security Operations and Management</div><div class="cert-emisor">IBM SkillsBuild • Dic 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Cloud Security</div><div class="cert-emisor">IBM SkillsBuild • Nov 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">System and Network Security</div><div class="cert-emisor">IBM SkillsBuild • Nov 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Vulnerability Management</div><div class="cert-emisor">IBM SkillsBuild • Nov 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Governance, Risk, Compliance, and Data Privacy</div><div class="cert-emisor">IBM SkillsBuild • Nov 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Artificial Intelligence Fundamentals with Capstone Project</div><div class="cert-emisor">IBM SkillsBuild • Ago 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Artificial Intelligence Fundamentals</div><div class="cert-emisor">IBM SkillsBuild • Ago 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Agile Explorer</div><div class="cert-emisor">IBM SkillsBuild • Jun 2025</div></div>
+                <div class="certificaciones-controles">
+                    <label class="certificaciones-busqueda" for="buscar-certificaciones">
+                        <span>BUSCAR CERTIFICACIÓN O EMISOR</span>
+                        <input id="buscar-certificaciones" type="search" placeholder="ESCRIBE PARA FILTRAR">
+                    </label>
+                    <p class="certificaciones-resultados" id="certificaciones-resultados" aria-live="polite">MOSTRANDO 41 DE 41 CERTIFICACIONES Y DISTINTIVOS</p>
                 </div>
-
-                <!-- Cisco -->
-                <h3>🟡 Cisco</h3>
-                <div class="cert-grid">
-                    <div class="cert-item"><div class="cert-nombre">Linux Essentials</div><div class="cert-emisor">Cisco • Ago 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Network Technician Career Path</div><div class="cert-emisor">Cisco • Jul 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">IT Customer Support Basics</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Operating Systems Basics</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Computer Hardware Basics</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">JavaScript Essentials 1</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Network Support and Security</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Python Essentials 2</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Cyber Threat Management</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Endpoint Security</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Python Essentials 1</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Junior Cybersecurity Analyst Career Path</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Network Defense</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Networking Basics</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Networking Devices and Initial Configuration</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Ethical Hacker</div><div class="cert-emisor">Cisco • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Introduction to Cybersecurity</div><div class="cert-emisor">Cisco • Dic 2022</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Introduction to IoT</div><div class="cert-emisor">Cisco • Dic 2022</div></div>
+                <div class="tabla-certificaciones-contenedor">
+                    <table class="tabla-certificaciones" id="tabla-certificaciones">
+                        <caption>LISTADO DE CERTIFICACIONES Y DISTINTIVOS</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" data-columna="0" aria-sort="none"><button type="button" data-columna="0">CERTIFICACIÓN O DISTINTIVO <i class="fa-solid fa-sort" aria-hidden="true"></i></button></th>
+                                <th scope="col" data-columna="1" aria-sort="none"><button type="button" data-columna="1">EMISOR <i class="fa-solid fa-sort" aria-hidden="true"></i></button></th>
+                                <th scope="col" data-columna="2" aria-sort="none"><button type="button" data-columna="2">FECHA <i class="fa-solid fa-sort" aria-hidden="true"></i></button></th>
+                            </tr>
+                        </thead>
+                        <tbody id="certificaciones-body">
+                            <tr><td>IBM SKILLSBUILD CYBERSECURITY CERTIFICATE</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-12">DIC 2025</td></tr>
+                            <tr><td>INCIDENT RESPONSE AND SYSTEMS FORENSICS</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-12">DIC 2025</td></tr>
+                            <tr><td>SECURITY OPERATIONS AND MANAGEMENT</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-12">DIC 2025</td></tr>
+                            <tr><td>CLOUD SECURITY</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-11">NOV 2025</td></tr>
+                            <tr><td>SYSTEM AND NETWORK SECURITY</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-11">NOV 2025</td></tr>
+                            <tr><td>VULNERABILITY MANAGEMENT</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-11">NOV 2025</td></tr>
+                            <tr><td>GOVERNANCE, RISK, COMPLIANCE, AND DATA PRIVACY</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-11">NOV 2025</td></tr>
+                            <tr><td>ARTIFICIAL INTELLIGENCE FUNDAMENTALS WITH CAPSTONE PROJECT</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-08">AGO 2025</td></tr>
+                            <tr><td>ARTIFICIAL INTELLIGENCE FUNDAMENTALS</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-08">AGO 2025</td></tr>
+                            <tr><td>AGILE EXPLORER</td><td>IBM SKILLSBUILD</td><td data-sort-value="2025-06">JUN 2025</td></tr>
+                            <tr><td>LINUX ESSENTIALS</td><td>CISCO NETACAD</td><td data-sort-value="2025-08">AGO 2025</td></tr>
+                            <tr><td>NETWORK TECHNICIAN CAREER PATH</td><td>CISCO NETACAD</td><td data-sort-value="2025-07">JUL 2025</td></tr>
+                            <tr><td>IT CUSTOMER SUPPORT BASICS</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>OPERATING SYSTEMS BASICS</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>COMPUTER HARDWARE BASICS</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>JAVASCRIPT ESSENTIALS 1</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>NETWORK SUPPORT AND SECURITY</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>PYTHON ESSENTIALS 2</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>CYBER THREAT MANAGEMENT</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>ENDPOINT SECURITY</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>PYTHON ESSENTIALS 1</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>JUNIOR CYBERSECURITY ANALYST CAREER PATH</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>NETWORK DEFENSE</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>NETWORKING BASICS</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>NETWORKING DEVICES AND INITIAL CONFIGURATION</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>ETHICAL HACKER</td><td>CISCO NETACAD</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>INTRODUCTION TO CYBERSECURITY</td><td>CISCO NETACAD</td><td data-sort-value="2022-12">DIC 2022</td></tr>
+                            <tr><td>INTRODUCTION TO IOT</td><td>CISCO NETACAD</td><td data-sort-value="2022-12">DIC 2022</td></tr>
+                            <tr><td>LFW111: INTRODUCTION TO NODE.JS</td><td>THE LINUX FOUNDATION</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>SKF100: OWASP® TOP 10 SECURITY THREATS</td><td>THE LINUX FOUNDATION</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>LFC108: CYBERSECURITY ESSENTIALS</td><td>THE LINUX FOUNDATION</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>LFD121: DEVELOPING SECURE SOFTWARE</td><td>THE LINUX FOUNDATION</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>LFS145: INTRODUCTION TO PROTOCOL BUFFERS</td><td>THE LINUX FOUNDATION</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>LFS101: INTRODUCTION TO LINUX</td><td>THE LINUX FOUNDATION</td><td data-sort-value="2025-04">ABR 2025</td></tr>
+                            <tr><td>CAMINO A LA EXCELENCIA EN SOPORTE TECNOLÓGICO (GOOGLE)</td><td>COURSERA</td><td data-sort-value="2025-03">MAR 2025</td></tr>
+                            <tr><td>GOOGLE CYBERSECURITY PROFESSIONAL CERTIFICATE V2</td><td>COURSERA</td><td data-sort-value="2025-02">FEB 2025</td></tr>
+                            <tr><td>INTRODUCCIÓN A LAS BASES DE DATOS</td><td>COURSERA</td><td data-sort-value="2025-02">FEB 2025</td></tr>
+                            <tr><td>CYBERSECURITY ESSENTIALS</td><td>COURSERA</td><td data-sort-value="2025-01">ENE 2025</td></tr>
+                            <tr><td>INTRODUCTION TO CYBERSECURITY CAREERS</td><td>COURSERA</td><td data-sort-value="2025-01">ENE 2025</td></tr>
+                            <tr><td>LINUX &amp; PRIVATE CLOUD ADMINISTRATION (IBM POWER)</td><td>COURSERA</td><td data-sort-value="2024-11">NOV 2024</td></tr>
+                            <tr><td>GENERATIVE AI FOR CYBERSECURITY PROFESSIONALS</td><td>COURSERA &amp; GOOGLE</td><td data-sort-value="9999-12">—</td></tr>
+                        </tbody>
+                    </table>
                 </div>
+            </div>
+        </section>
+    </main>
 
-                <!-- The Linux Foundation -->
-                <h3>🐧 The Linux Foundation</h3>
-                <div class="cert-grid">
-                    <div class="cert-item"><div class="cert-nombre">LFW111: Introduction to Node.js</div><div class="cert-emisor">The Linux Foundation • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">SKF100: OWASP® Top 10 Security Threats</div><div class="cert-emisor">The Linux Foundation • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">LFC108: Cybersecurity Essentials</div><div class="cert-emisor">The Linux Foundation • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">LFD121: Developing Secure Software</div><div class="cert-emisor">The Linux Foundation • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">LFS145: Introduction to Protocol Buffers</div><div class="cert-emisor">The Linux Foundation • Abr 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">LFS101: Introduction to Linux</div><div class="cert-emisor">The Linux Foundation • Abr 2025</div></div>
-                </div>
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+    <script>
+        const tablaCertificaciones = document.getElementById("tabla-certificaciones");
+        const cuerpoCertificaciones = document.getElementById("certificaciones-body");
+        const buscarCertificaciones = document.getElementById("buscar-certificaciones");
+        const resultadosCertificaciones = document.getElementById("certificaciones-resultados");
+        const filasCertificaciones = Array.from(cuerpoCertificaciones.rows);
+        const encabezadosCertificaciones = Array.from(tablaCertificaciones.querySelectorAll("th[data-columna]"));
+        const comparadorCertificaciones = new Intl.Collator("es", { numeric: true, sensitivity: "base" });
+        let columnaOrdenada = null;
+        let direccionOrden = 1;
 
-                <!-- Coursera & Google -->
-                <h3>📚 Coursera & Google</h3>
-                <div class="cert-grid">
-                    <div class="cert-item"><div class="cert-nombre">Camino a la Excelencia en Soporte Tecnológico (Google)</div><div class="cert-emisor">Coursera • Mar 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Google Cybersecurity Professional Certificate V2</div><div class="cert-emisor">Coursera • Feb 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Introducción a las Bases de Datos</div><div class="cert-emisor">Coursera • Feb 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Cybersecurity Essentials</div><div class="cert-emisor">Coursera • Ene 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Introduction to Cybersecurity Careers</div><div class="cert-emisor">Coursera • Ene 2025</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Linux & Private Cloud Administration (IBM Power)</div><div class="cert-emisor">Coursera • Nov 2024</div></div>
-                    <div class="cert-item"><div class="cert-nombre">Generative AI for Cybersecurity Professionals
+        function normalizarTexto(texto) {
+            return texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es");
+        }
+
+        function actualizarCertificaciones() {
+            const consulta = normalizarTexto(buscarCertificaciones.value.trim());
+            const filasVisibles = filasCertificaciones.filter((fila) =>
+                normalizarTexto(fila.textContent).includes(consulta)
+            );
+
+            if (columnaOrdenada !== null) {
+                filasVisibles.sort((filaA, filaB) => {
+                    const celdaA = filaA.cells[columnaOrdenada];
+                    const celdaB = filaB.cells[columnaOrdenada];
+                    const valorA = columnaOrdenada === 2 ? celdaA.dataset.sortValue : celdaA.textContent.trim();
+                    const valorB = columnaOrdenada === 2 ? celdaB.dataset.sortValue : celdaB.textContent.trim();
+                    return direccionOrden * comparadorCertificaciones.compare(valorA, valorB);
+                });
+            }
+
+            if (filasVisibles.length === 0) {
+                const filaVacia = document.createElement("tr");
+                const celdaVacia = document.createElement("td");
+                celdaVacia.colSpan = 3;
+                celdaVacia.textContent = "NO HAY CERTIFICACIONES QUE COINCIDAN CON LA BÚSQUEDA.";
+                filaVacia.append(celdaVacia);
+                cuerpoCertificaciones.replaceChildren(filaVacia);
+            } else {
+                cuerpoCertificaciones.replaceChildren(...filasVisibles);
+            }
+
+            resultadosCertificaciones.textContent =
+                `MOSTRANDO ${filasVisibles.length} DE ${filasCertificaciones.length} CERTIFICACIONES Y DISTINTIVOS`;
+        }
+
+        buscarCertificaciones.addEventListener("input", actualizarCertificaciones);
+
+        encabezadosCertificaciones.forEach((encabezado) => {
+            encabezado.querySelector("button").addEventListener("click", (evento) => {
+                const nuevaColumna = Number(evento.currentTarget.dataset.columna);
+                direccionOrden = columnaOrdenada === nuevaColumna ? direccionOrden * -1 : 1;
+                columnaOrdenada = nuevaColumna;
+
+                encabezadosCertificaciones.forEach((elemento) => elemento.setAttribute("aria-sort", "none"));
+                encabezado.setAttribute("aria-sort", direccionOrden === 1 ? "ascending" : "descending");
+                actualizarCertificaciones();
+            });
+        });
+    </script>
+</body>
+</html>
