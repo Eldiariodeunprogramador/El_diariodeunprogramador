@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de soporte técnico, desarrollo de software, seguridad informática y negociación internacional.">
+    <title>Servicios | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        .pagina-servicios {
+            max-width: 1200px;
+            min-height: calc(100vh - 260px - 69px - 125px);
+        }
+
+        .introduccion-servicios {
+            text-transform: none;
+        }
+
+        .introduccion-servicios p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .servicios-grid {
+            display: grid;
+            gap: 1rem;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        }
+
+        .servicio-item {
+            align-items: center;
+            border-bottom: 4px solid var(--color-destacado);
+            border-top: 4px solid var(--color-destacado);
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            min-height: 225px;
+            text-align: center;
+            text-transform: none;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .servicio-item:hover,
+        .servicio-item:focus-within {
+            box-shadow: 0 10px 24px rgba(26, 95, 122, 0.18);
+            transform: translateY(-6px);
+        }
+
+        .servicio-item > i {
+            color: var(--color-primario);
+            font-size: 2.5rem;
+        }
+
+        .servicio-item h3 {
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .boton-servicio {
+            align-items: center;
+            background: var(--color-primario);
+            border-radius: 6px;
+            color: #ffffff;
+            display: inline-flex;
+            gap: 0.5rem;
+            margin-top: auto;
+            padding: 0.65rem 1rem;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .boton-servicio:hover,
+        .boton-servicio:focus-visible {
+            background: var(--color-secundario);
+        }
+
+        @media (max-width: 600px) {
+            .introduccion-servicios p {
+                font-size: 1.05rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .servicio-item {
+                transition: none;
+            }
+
+            .servicio-item:hover,
+            .servicio-item:focus-within {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE | DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a class="activo" href="servicios.html" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
+    <main class="contenedor pagina-servicios">
+        <section>
+            <h2>Introducción</h2>
+            <div class="tarjeta introduccion-servicios">
+                <p>Ofrezco servicios orientados a apoyar a personas y organizaciones en sus necesidades tecnológicas y empresariales. Cada propuesta parte de comprender el contexto y busca aportar soluciones prácticas, responsables y acordes con los objetivos de cada proyecto.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Áreas de servicio</h2>
+            <div class="servicios-grid">
+                <article class="tarjeta servicio-item">
+                    <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+                    <h3>Soporte técnico</h3>
+                    <a class="boton-servicio" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20soporte%20t%C3%A9cnico" aria-label="Consultar por soporte técnico">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Más información
+                    </a>
+                </article>
+                <article class="tarjeta servicio-item">
+                    <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                    <h3>Desarrollo de software</h3>
+                    <a class="boton-servicio" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20desarrollo%20de%20software" aria-label="Consultar por desarrollo de software">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Más información
+                    </a>
+                </article>
+                <article class="tarjeta servicio-item">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <h3>Seguridad informática</h3>
+                    <a class="boton-servicio" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20seguridad%20inform%C3%A1tica" aria-label="Consultar por seguridad informática">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Más información
+                    </a>
+                </article>
+                <article class="tarjeta servicio-item">
+                    <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                    <h3>Negociación Internacional</h3>
+                    <a class="boton-servicio" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20negociaci%C3%B3n%20internacional" aria-label="Consultar por negociación internacional">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Más información
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>
