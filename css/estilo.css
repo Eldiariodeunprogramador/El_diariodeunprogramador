@@ -46,15 +46,24 @@ body {
     width: 128px;
 }
 
+.contenedor-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+}
+
 .contenedor-header h1 {
     font-size: 2.5rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0;
+    text-align: left;
 }
 
 .subtitulo {
     font-size: 1.2rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0;
     opacity: 0.95;
+    text-align: left;
 }
 
 .ubicacion {
@@ -670,10 +679,17 @@ footer p {
 
     .contenedor-header h1 {
         font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .contenedor-header {
+        align-items: center;
+        text-align: center;
     }
 
     .subtitulo {
         font-size: 1rem;
+        text-align: center;
     }
 
     .menu-principal {
