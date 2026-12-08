@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicio de redacción, edición e investigación con rigor, claridad y fuentes verificables.">
+    <title>Redacción e investigación | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/redaccion.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a class="activo" href="servicios.html" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
+    <main class="contenedor pagina-redaccion">
+        <nav class="ruta-pagina" aria-label="Ruta de navegación">
+            <a href="servicios.html">Servicios</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <span aria-current="page">Redacción e investigación</span>
+        </nav>
+
+        <section class="presentacion-redaccion" aria-labelledby="titulo-redaccion">
+            <div class="icono-redaccion" aria-hidden="true">
+                <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <div>
+                <p class="etiqueta-redaccion">Comunicación clara, ideas con fundamento</p>
+                <h2 id="titulo-redaccion">Redacción e investigación</h2>
+                <p class="resumen-redaccion">Apoyo para convertir ideas, información y objetivos en textos claros, bien estructurados y respaldados por fuentes confiables.</p>
+                <a class="boton-redaccion" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20redacci%C3%B3n%20e%20investigaci%C3%B3n">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> Solicitar información
+                </a>
+            </div>
+        </section>
+
+        <section class="seccion-redaccion" aria-labelledby="alcance-redaccion">
+            <h2 id="alcance-redaccion">¿Cómo puedo ayudarte?</h2>
+            <div class="opciones-redaccion">
+                <article class="tarjeta opcion-redaccion">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <h3>Redacción y edición</h3>
+                    <p>Creación, revisión y mejora de textos para comunicar ideas con coherencia, buena estructura y el tono adecuado para cada propósito.</p>
+                </article>
+                <article class="tarjeta opcion-redaccion">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <h3>Investigación documental</h3>
+                    <p>Búsqueda, selección y organización de información relevante a partir de fuentes identificables y pertinentes para el tema.</p>
+                </article>
+                <article class="tarjeta opcion-redaccion">
+                    <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+                    <h3>Estructura y referencias</h3>
+                    <p>Apoyo para ordenar contenidos, mejorar la presentación de argumentos y dar formato a citas y referencias según los requisitos acordados.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion-redaccion" aria-labelledby="proceso-redaccion">
+            <h2 id="proceso-redaccion">Un proceso transparente</h2>
+            <div class="tarjeta proceso-redaccion">
+                <ol>
+                    <li><strong>Definimos el objetivo:</strong> conversamos sobre el tema, el público, el alcance y las indicaciones del proyecto.</li>
+                    <li><strong>Organizamos el trabajo:</strong> acordamos entregables, plazos y criterios de revisión antes de comenzar.</li>
+                    <li><strong>Desarrollamos y revisamos:</strong> trabajamos el contenido con atención a la claridad, consistencia y respaldo de las fuentes.</li>
+                </ol>
+                <p>El alcance y el plazo se confirman de acuerdo con las características de cada solicitud. La información y las fuentes utilizadas se presentan con transparencia.</p>
+            </div>
+        </section>
+
+        <aside class="contacto-redaccion">
+            <div>
+                <h2>¿Tienes un proyecto en mente?</h2>
+                <p>Cuéntame qué necesitas y revisaremos juntos el alcance del servicio.</p>
+            </div>
+            <a class="boton-redaccion boton-contacto" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20redacci%C3%B3n%20e%20investigaci%C3%B3n">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contactar
+            </a>
+        </aside>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>
