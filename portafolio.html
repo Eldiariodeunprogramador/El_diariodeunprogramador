@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio web de Leonel Alberto Ospina: proyectos y páginas de El Diario de un Programador.">
+    <title>Portafolio | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/portafolio.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a href="servicios.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a class="activo" href="portafolio.html" aria-current="page"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Portafolio</a>
+    </nav>
+
+    <main class="contenedor pagina-portafolio">
+        <nav class="ruta-portafolio" aria-label="Ruta de navegación">
+            <a href="index.html">Inicio</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <span aria-current="page">Portafolio</span>
+        </nav>
+
+        <section class="presentacion-portafolio" aria-labelledby="titulo-portafolio">
+            <p class="etiqueta-portafolio">Proyectos y trabajo digital</p>
+            <h2 id="titulo-portafolio">Portafolio</h2>
+            <p>Una muestra de las páginas y componentes que forman El Diario de un Programador. Este sitio reúne contenidos de tecnología, información profesional y una presentación de servicios.</p>
+        </section>
+
+        <section class="seccion-portafolio" aria-labelledby="titulo-proyectos">
+            <h2 id="titulo-proyectos">Proyectos destacados</h2>
+            <div class="categorias-software-portafolio" aria-label="Categorías de software">
+                <div class="categoria-caja-portafolio">
+                    <details class="categoria-software-portafolio">
+                        <summary>1. Software web</summary>
+                        <p>Aplicaciones y sitios accesibles desde un navegador para distintos dispositivos.</p>
+                    </details>
+                    <a class="boton-categoria-portafolio" href="desarrollo_software.html" aria-label="Leer más sobre software web">Leer más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="categoria-caja-portafolio">
+                    <details class="categoria-software-portafolio">
+                        <summary>2. Software de escritorio</summary>
+                        <p>Programas instalables diseñados para ejecutarse en una computadora.</p>
+                    </details>
+                    <a class="boton-categoria-portafolio" href="desarrollo_software.html" aria-label="Leer más sobre software de escritorio">Leer más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="categoria-caja-portafolio">
+                    <details class="categoria-software-portafolio">
+                        <summary>3. Software móvil</summary>
+                        <p>Aplicaciones para teléfonos y tabletas, adaptadas a sus plataformas.</p>
+                    </details>
+                    <a class="boton-categoria-portafolio" href="desarrollo_software.html" aria-label="Leer más sobre software móvil">Leer más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="categoria-caja-portafolio">
+                    <details class="categoria-software-portafolio">
+                        <summary>4. Bases de datos</summary>
+                        <p>Soluciones para organizar, consultar y mantener información de forma estructurada.</p>
+                    </details>
+                    <a class="boton-categoria-portafolio" href="bases_datos.html" aria-label="Leer más sobre bases de datos">Leer más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <aside class="contacto-portafolio">
+            <div>
+                <h2>¿Quieres conversar sobre un proyecto?</h2>
+                <p>Cuéntame tu idea y revisaremos juntos cómo abordarla.</p>
+            </div>
+            <a href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20sobre%20un%20proyecto">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contactar
+            </a>
+        </aside>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>
