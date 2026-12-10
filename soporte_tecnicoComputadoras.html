@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Orientación y soporte técnico para computadores de escritorio y laptops: configuración, programas y diagnóstico inicial.">
+    <title>Soporte técnico para computadores y laptops | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/soporte.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a class="activo" href="servicios.html" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
+    <main class="contenedor pagina-soporte">
+        <nav class="ruta-soporte" aria-label="Ruta de navegación">
+            <a href="servicios.html">Servicios</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <a href="soporte_tecnico.html">Soporte técnico</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <span aria-current="page">Computadoras y laptops</span>
+        </nav>
+
+        <section class="introduccion-soporte" aria-labelledby="titulo-soporte-computadoras">
+            <div class="icono-soporte" aria-hidden="true">
+                <i class="fa-solid fa-laptop"></i>
+            </div>
+            <div>
+                <p class="etiqueta-soporte">Orientación para equipos de escritorio y portátiles</p>
+                <h2 id="titulo-soporte-computadoras">Soporte técnico para computadoras y laptops</h2>
+                <p>Asistencia para resolver inconvenientes de uso cotidiano, configurar el equipo y entender posibles causas de fallas. Revisamos contigo los síntomas y los pasos adecuados según el dispositivo y sus condiciones.</p>
+                <a class="boton-soporte" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20soporte%20t%C3%A9cnico%20para%20computadoras">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> Consultar el servicio
+                </a>
+            </div>
+        </section>
+
+        <section aria-labelledby="alcance-soporte-computadoras">
+            <h2 id="alcance-soporte-computadoras">¿En qué podemos ayudarte?</h2>
+            <div class="opciones-soporte">
+                <article class="tarjeta opcion-soporte">
+                    <i class="fa-solid fa-gear" aria-hidden="true"></i>
+                    <h2>Configuración y programas</h2>
+                    <p>Orientación para configurar funciones del sistema y resolver dudas sobre programas, actualizaciones y dispositivos conectados.</p>
+                </article>
+                <article class="tarjeta opcion-soporte">
+                    <i class="fa-solid fa-gauge-high" aria-hidden="true"></i>
+                    <h2>Rendimiento y diagnóstico inicial</h2>
+                    <p>Revisión inicial de problemas de lentitud, inicio, conectividad u otros síntomas para identificar posibles opciones de solución.</p>
+                </article>
+            </div>
+        </section>
+
+        <aside class="tarjeta opcion-soporte">
+            <h2>Antes de solicitar asistencia</h2>
+            <p>Indica si se trata de una computadora de escritorio o una laptop, el sistema operativo si lo conoces y los síntomas observados. No compartas contraseñas ni códigos de acceso. Respalda tus archivos importantes cuando sea posible; cualquier reparación física o intervención se evalúa y acuerda previamente.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>

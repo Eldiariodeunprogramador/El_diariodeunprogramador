@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Orientación y soporte técnico para teléfonos móviles y tabletas: configuración, aplicaciones y conectividad.">
+    <title>Soporte técnico móvil | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/soporte.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a class="activo" href="servicios.html" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
+    <main class="contenedor pagina-soporte">
+        <nav class="ruta-soporte" aria-label="Ruta de navegación">
+            <a href="servicios.html">Servicios</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <a href="soporte_tecnico.html">Soporte técnico</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <span aria-current="page">Móvil</span>
+        </nav>
+
+        <section class="introduccion-soporte" aria-labelledby="titulo-soporte-movil">
+            <div class="icono-soporte" aria-hidden="true">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <div>
+                <p class="etiqueta-soporte">Orientación para teléfonos y tabletas</p>
+                <h2 id="titulo-soporte-movil">Soporte técnico móvil</h2>
+                <p>Asistencia para entender y resolver inconvenientes de uso cotidiano en dispositivos móviles. Revisamos contigo el problema y las opciones disponibles según el modelo y el estado del equipo.</p>
+                <a class="boton-soporte" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20soporte%20t%C3%A9cnico%20m%C3%B3vil">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> Consultar el servicio
+                </a>
+            </div>
+        </section>
+
+        <section aria-labelledby="alcance-soporte-movil">
+            <h2 id="alcance-soporte-movil">¿En qué podemos ayudarte?</h2>
+            <div class="opciones-soporte">
+                <article class="tarjeta opcion-soporte">
+                    <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                    <h2>Configuración y aplicaciones</h2>
+                    <p>Orientación para configurar funciones del dispositivo, instalar o actualizar aplicaciones y resolver dudas sobre su uso.</p>
+                </article>
+                <article class="tarjeta opcion-soporte">
+                    <i class="fa-solid fa-wifi" aria-hidden="true"></i>
+                    <h2>Conectividad y diagnóstico inicial</h2>
+                    <p>Revisión inicial de problemas de conexión, almacenamiento o funcionamiento para identificar posibles pasos a seguir.</p>
+                </article>
+            </div>
+        </section>
+
+        <aside class="tarjeta opcion-soporte">
+            <h2>Antes de solicitar asistencia</h2>
+            <p>Describe el modelo del dispositivo y el problema observado. No compartas contraseñas ni códigos de verificación. Si es posible, respalda la información importante antes de realizar cambios; los pasos recomendados dependerán de cada caso.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>

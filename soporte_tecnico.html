@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce las opciones de soporte técnico para dispositivos móviles, computadores y laptops.">
+    <title>Soporte técnico | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/soporte.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a class="activo" href="servicios.html" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
+    <main class="contenedor pagina-soporte">
+        <nav class="ruta-soporte" aria-label="Ruta de navegación">
+            <a href="servicios.html">Servicios</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <span aria-current="page">Soporte técnico</span>
+        </nav>
+
+        <section class="introduccion-soporte" aria-labelledby="titulo-soporte">
+            <div class="icono-soporte" aria-hidden="true">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <div>
+                <p class="etiqueta-soporte">Acompañamiento práctico para tus dispositivos</p>
+                <h2 id="titulo-soporte">Servicio de soporte técnico</h2>
+                <p>Orientación y asistencia para ayudarte a resolver inconvenientes, mantener tus equipos en buen estado y aprovechar mejor tus dispositivos. Elige el tipo de equipo para conocer más sobre cada opción.</p>
+            </div>
+        </section>
+
+        <section class="opciones-soporte" aria-label="Tipos de soporte técnico">
+            <article class="tarjeta opcion-soporte">
+                <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+                <h2>SOPORTE TÉCNICO MÓVIL</h2>
+                <p>Asistencia para teléfonos móviles y tabletas: configuración, aplicaciones, conectividad y solución de problemas de uso cotidiano.</p>
+                <a class="boton-soporte" href="soporte_tecnicoMovil.html" aria-label="Más información sobre soporte técnico móvil">
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Ver soporte móvil
+                </a>
+            </article>
+
+            <article class="tarjeta opcion-soporte">
+                <i class="fa-solid fa-laptop" aria-hidden="true"></i>
+                <h2>SOPORTE TÉCNICO COMPUTADORAS Y LAPTOP</h2>
+                <p>Ayuda con computadores de escritorio y portátiles: configuración, programas, rendimiento y diagnóstico inicial de fallas.</p>
+                <a class="boton-soporte" href="soporte_tecnicoComputadoras.html" aria-label="Más información sobre soporte técnico para computadoras y laptops">
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Ver soporte para computadores
+                </a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>
