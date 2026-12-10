@@ -3,6 +3,11 @@
     min-height: calc(100vh - 260px - 69px - 125px);
 }
 
+.estilo
+{
+    text-align: justify;
+}
+
 .ruta-portafolio {
     align-items: center;
     color: #5d6870;
@@ -49,10 +54,11 @@
 }
 
 .presentacion-portafolio p:last-child {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     line-height: 1.8;
-    max-width: 800px;
+    max-width: none;
     text-align: justify;
+    text-align-last: justify;
 }
 
 .seccion-portafolio > h2 {
@@ -96,15 +102,18 @@
 .categoria-software-portafolio summary {
     color: var(--color-primario);
     cursor: pointer;
+    font-size: 1.1rem;
     font-weight: 700;
     list-style-position: inside;
     padding: 1rem;
 }
 
 .categoria-software-portafolio p {
-    line-height: 1.65;
+    font-size: 1.1rem;
+    line-height: 1.75;
     padding: 0 1rem 1rem;
     text-align: justify;
+    text-align-last: justify;
 }
 
 .boton-categoria-portafolio,
@@ -147,8 +156,10 @@
 }
 
 .contacto-portafolio p {
+    font-size: 1.1rem;
     line-height: 1.75;
     text-align: justify;
+    text-align-last: justify;
 }
 
 @media (max-width: 800px) {
