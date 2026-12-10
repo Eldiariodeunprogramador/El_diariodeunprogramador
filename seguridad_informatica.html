@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Orientación en seguridad informática para proteger dispositivos, cuentas e información digital.">
+    <title>Seguridad informática | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/seguridadInformatica.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a class="activo" href="servicios.html" aria-current="page"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="index.html#noticias"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Noticias</a>
+        <a href="index.html#enfoque"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Enfoque</a>
+    </nav>
+
+    <main class="contenedor pagina-seguridad">
+        <nav class="ruta-seguridad" aria-label="Ruta de navegación">
+            <a href="servicios.html">Servicios</a>
+            <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            <span aria-current="page">Seguridad informática</span>
+        </nav>
+
+        <section class="presentacion-seguridad" aria-labelledby="titulo-seguridad">
+            <div class="icono-seguridad" aria-hidden="true">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div>
+                <p class="etiqueta-seguridad">Protección responsable de tu entorno digital</p>
+                <h2 id="titulo-seguridad">Seguridad informática</h2>
+                <p class="resumen-seguridad">Orientación para reducir riesgos y proteger dispositivos, cuentas e información. Revisamos tu contexto y proponemos medidas prácticas acordes con tus necesidades y los recursos disponibles.</p>
+                <a class="boton-seguridad" href="mailto:eldiariodeunprogramador@gmail.com?subject=Consulta%20por%20seguridad%20inform%C3%A1tica">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> Consultar el servicio
+                </a>
+            </div>
+        </section>
+
+        <section class="seccion-seguridad" aria-labelledby="alcance-seguridad">
+            <h2 id="alcance-seguridad">¿EN QUÉ PUEDO AYUDARTE?</h2>
+            <div class="opciones-seguridad">
+                <article class="tarjeta opcion-seguridad">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <h3>Revisión de seguridad</h3>
+                    <p>Identificación de configuraciones y prácticas que podrían aumentar la exposición de tus equipos, cuentas o información.</p>
+                </article>
+                <article class="tarjeta opcion-seguridad">
+                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                    <h3>Protección de cuentas y dispositivos</h3>
+                    <p>Recomendaciones para contraseñas seguras, autenticación en dos pasos, actualizaciones y configuración de privacidad.</p>
+                </article>
+                <article class="tarjeta opcion-seguridad">
+                    <i class="fa-solid fa-database" aria-hidden="true"></i>
+                    <h3>Respaldo y cuidado de la información</h3>
+                    <p>Orientación para establecer copias de seguridad y organizar el acceso a la información importante.</p>
+                </article>
+                <article class="tarjeta opcion-seguridad">
+                    <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                    <h3>Orientación ante incidentes</h3>
+                    <p>Apoyo inicial para ordenar los pasos a seguir ante actividad sospechosa, pérdida de acceso o exposición de información.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion-seguridad" aria-labelledby="proceso-seguridad">
+            <h2 id="proceso-seguridad">UN ENFOQUE CLARO Y AUTORIZADO</h2>
+            <div class="tarjeta proceso-seguridad">
+                <ol>
+                    <li><strong>Entendemos el contexto:</strong> conversamos sobre los dispositivos, cuentas o procesos que deseas proteger.</li>
+                    <li><strong>Definimos el alcance:</strong> acordamos las revisiones y recomendaciones antes de iniciar cualquier actividad.</li>
+                    <li><strong>Revisamos opciones:</strong> presentamos hallazgos y pasos preventivos priorizados según tus necesidades.</li>
+                </ol>
+                <p>Las revisiones se realizan únicamente en dispositivos, cuentas y sistemas propios o para los que cuentes con autorización expresa. Las medidas recomendadas reducen riesgos, pero no garantizan protección absoluta.</p>
+            </div>
+        </section>
+
+        <aside class="contacto-seguridad">
+            <div>
+                <h2>¿Quieres mejorar la protección de tu información?</h2>
+                <p>Cuéntame qué entorno necesitas proteger y revisaremos juntos los próximos pasos.</p>
+            </div>           
+        </aside>
+
+        <section class="principios-seguridad" aria-labelledby="titulo-principios-seguridad">
+            <h2 id="titulo-principios-seguridad">PRINCIPIOS FUNDAMENTALES DE SEGURIDAD</h2>
+            <div class="cuadros-principios-seguridad">
+                <details class="cuadro-principio-seguridad">
+                    <summary><span>1.</span> CONFIDENCIALIDAD</summary>
+                    <p>La información solo debe estar disponible para las personas autorizadas. Se protege con controles de acceso, contraseñas seguras y cuidado al compartir datos.</p>
+                </details>
+                <details class="cuadro-principio-seguridad">
+                    <summary><span>2.</span> INTEGRIDAD</summary>
+                    <p>La información debe mantenerse correcta y completa, evitando cambios o eliminaciones no autorizados. Las revisiones y copias de seguridad ayudan a preservarla.</p>
+                </details>
+                <details class="cuadro-principio-seguridad">
+                    <summary><span>3.</span> DISPONIBILIDAD</summary>
+                    <p>La información y los sistemas deben estar accesibles cuando las personas autorizadas los necesiten. El mantenimiento y los respaldos ayudan a reducir interrupciones.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="fases-seguridad" aria-labelledby="titulo-fases-seguridad">
+            <h2 id="titulo-fases-seguridad">ETAPAS PARA GESTIONAR LA SEGURIDAD</h2>
+            <div class="cuadros-fases-seguridad">
+                <article class="fase-seguridad fase-identificar">
+                    <h3><span>1.</span> IDENTIFICAR</h3>
+                    <p>Reconocer los equipos, datos y riesgos que necesitan atención.</p>
+                </article>
+                <article class="fase-seguridad fase-proteger">
+                    <h3><span>2.</span> PROTEGER</h3>
+                    <p>Aplicar medidas preventivas para reducir riesgos y proteger los recursos.</p>
+                </article>
+                <article class="fase-seguridad fase-detectar">
+                    <h3><span>3.</span> DETECTAR</h3>
+                    <p>Estar atento a actividades inusuales o señales de un posible incidente.</p>
+                </article>
+                <article class="fase-seguridad fase-responder">
+                    <h3><span>4.</span> RESPONDER</h3>
+                    <p>Actuar ante un incidente para contenerlo y reducir su impacto.</p>
+                </article>
+                <article class="fase-seguridad fase-recuperar">
+                    <h3><span>5.</span> RECUPERAR</h3>
+                    <p>Restablecer los servicios y la información, y revisar las mejoras necesarias.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+</body>
+</html>
