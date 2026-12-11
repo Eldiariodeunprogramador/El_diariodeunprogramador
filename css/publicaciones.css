@@ -1,0 +1,501 @@
+.pagina-publicaciones {
+    max-width: 1200px;
+    min-height: calc(100vh - 260px - 69px - 125px);
+    text-transform: none;
+}
+
+.encabezado-publicaciones {
+    background: linear-gradient(135deg, #123f53, #1a5f7a 58%, #159895);
+    border-radius: 18px;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    padding: clamp(2rem, 5vw, 4rem);
+}
+
+.etiqueta-publicaciones {
+    align-items: center;
+    color: #b6f3e8;
+    display: flex;
+    font-size: 0.85rem;
+    font-weight: 700;
+    gap: 0.55rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.9rem;
+    text-transform: uppercase;
+}
+
+.encabezado-publicaciones h2 {
+    border: 0;
+    color: #ffffff;
+    display: block;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+    margin: 0 0 0.9rem;
+    max-width: 760px;
+    padding: 0;
+}
+
+.encabezado-publicaciones > p:last-child {
+    color: #e4f1f3;
+    font-size: 1.08rem;
+    max-width: 660px;
+}
+
+.catalogo-publicaciones {
+    margin-bottom: 2.5rem;
+}
+
+.barra-catalogo {
+    align-items: end;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+}
+
+.barra-catalogo h2 {
+    margin: 0;
+}
+
+.busqueda-publicaciones {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #d5e0e4;
+    border-radius: 9px;
+    color: #62737b;
+    display: flex;
+    gap: 0.7rem;
+    max-width: 390px;
+    padding: 0.7rem 0.9rem;
+    width: 100%;
+}
+
+.busqueda-publicaciones:focus-within {
+    border-color: var(--color-secundario);
+    box-shadow: 0 0 0 3px rgba(21, 152, 149, 0.16);
+}
+
+.busqueda-publicaciones input {
+    background: transparent;
+    border: 0;
+    color: var(--color-texto);
+    font: inherit;
+    min-width: 0;
+    outline: 0;
+    width: 100%;
+}
+
+.busqueda-publicaciones input::placeholder {
+    color: #74838a;
+}
+
+.filtros-publicaciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+}
+
+.filtro-publicaciones {
+    background: #ffffff;
+    border: 1px solid #d5e0e4;
+    border-radius: 999px;
+    color: var(--color-primario);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filtro-publicaciones:hover,
+.filtro-publicaciones:focus-visible {
+    border-color: var(--color-secundario);
+}
+
+.filtro-publicaciones.activo {
+    background: var(--color-primario);
+    border-color: var(--color-primario);
+    color: #ffffff;
+}
+
+.resultado-publicaciones {
+    color: #5d6870;
+    font-size: 0.92rem;
+    margin-bottom: 1rem;
+}
+
+.rejilla-publicaciones {
+    display: grid;
+    gap: 1.2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+}
+
+.tarjeta-publicacion {
+    background: #ffffff;
+    border: 1px solid #e4eaed;
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+    min-width: 0;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.tarjeta-publicacion:hover,
+.tarjeta-publicacion:focus-within {
+    box-shadow: 0 12px 28px rgba(26, 95, 122, 0.16);
+    transform: translateY(-4px);
+}
+
+.tarjeta-publicacion[hidden] {
+    display: none;
+}
+
+.portada-publicacion {
+    align-items: center;
+    background: linear-gradient(135deg, #1a5f7a, #159895);
+    color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    font-size: 3rem;
+    height: 150px;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.portada-publicacion::after {
+    background: linear-gradient(180deg, rgba(7, 26, 38, 0.05), rgba(7, 26, 38, 0.42));
+    content: "";
+    inset: 0;
+    position: absolute;
+}
+
+.portada-publicacion img {
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+    position: absolute;
+    transition: transform 0.35s ease;
+    width: 100%;
+}
+
+.tarjeta-publicacion:hover .portada-publicacion img,
+.tarjeta-publicacion:focus-within .portada-publicacion img {
+    transform: scale(1.05);
+}
+
+.portada-publicacion i {
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+    position: relative;
+    z-index: 1;
+}
+
+.portada-seguridad {
+    background: linear-gradient(135deg, #163c55, #368fa0);
+}
+
+.portada-codigo {
+    background: linear-gradient(135deg, #302a62, #6855a3);
+}
+
+.portada-datos {
+    background: linear-gradient(135deg, #125b69, #45a68d);
+}
+
+.portada-recuperacion {
+    background: linear-gradient(135deg, #28515f, #668b8c);
+}
+
+.portada-libro {
+    height: 165px;
+}
+
+.portada-clean {
+    background: linear-gradient(135deg, #823e32, #d18a58);
+}
+
+.portada-pragmatic {
+    background: linear-gradient(135deg, #304553, #5f8990);
+}
+
+.portada-javascript {
+    background: linear-gradient(135deg, #a27b14, #e0b83e);
+    color: #332b10;
+}
+
+.portada-sistemas {
+    background: linear-gradient(135deg, #34436e, #647caa);
+}
+
+.portada-escritura {
+    background: linear-gradient(135deg, #5d456f, #a279a6);
+}
+
+.portada-soporte {
+    background: linear-gradient(135deg, #345466, #538d9c);
+}
+
+.portada-movil {
+    background: linear-gradient(135deg, #235d70, #55a9a0);
+}
+
+.portada-negocios {
+    background: linear-gradient(135deg, #455443, #91a66c);
+}
+
+.portada-sicp {
+    background: linear-gradient(135deg, #4a3d72, #8173b0);
+}
+
+.portada-redes {
+    background: linear-gradient(135deg, #234b64, #5686a1);
+}
+
+.portada-mythical {
+    background: linear-gradient(135deg, #62453d, #a57c66);
+}
+
+.portada-algoritmos {
+    background: linear-gradient(135deg, #344d58, #668c89);
+}
+
+.portada-investigacion {
+    height: 165px;
+}
+
+.portada-identidad {
+    background: linear-gradient(135deg, #315c70, #57a5a0);
+}
+
+.portada-calidad {
+    background: linear-gradient(135deg, #4a4774, #8178a9);
+}
+
+.portada-respaldo {
+    background: linear-gradient(135deg, #475644, #8b9b66);
+}
+
+.contenido-publicacion {
+    padding: 1.15rem 1.2rem 1.3rem;
+}
+
+.tipo-publicacion {
+    color: var(--color-secundario);
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.contenido-publicacion h3 {
+    color: #203b48;
+    font-size: 1.12rem;
+    line-height: 1.35;
+    margin-bottom: 0.65rem;
+}
+
+.contenido-publicacion p {
+    color: #58676e;
+    font-size: 0.94rem;
+    line-height: 1.6;
+}
+
+.enlace-publicacion {
+    align-items: center;
+    color: var(--color-primario);
+    display: inline-flex;
+    font-size: 0.9rem;
+    font-weight: 700;
+    gap: 0.45rem;
+    margin-top: 1rem;
+    text-decoration: none;
+}
+
+.enlace-publicacion:hover,
+.enlace-publicacion:focus-visible {
+    color: var(--color-secundario);
+    text-decoration: underline;
+}
+
+.autor-publicacion {
+    align-items: flex-start;
+    color: #5d6870;
+    display: flex;
+    font-size: 0.9rem;
+    gap: 0.45rem;
+    line-height: 1.45;
+    margin-top: 1rem;
+}
+
+.autor-publicacion i {
+    color: var(--color-primario);
+    margin-top: 0.2rem;
+}
+
+.sin-resultados {
+    background: #ffffff;
+    border: 1px dashed #b7c8ce;
+    border-radius: 12px;
+    color: #53636b;
+    margin-top: 1rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.sin-resultados[hidden] {
+    display: none;
+}
+
+.zona-laboratorios {
+    background: #eaf3f4;
+    border: 1px solid #d5e5e7;
+    border-radius: 18px;
+    margin-bottom: 2.5rem;
+    padding: clamp(1.3rem, 3vw, 2.2rem);
+}
+
+.encabezado-laboratorios {
+    margin-bottom: 1.4rem;
+}
+
+.etiqueta-laboratorios {
+    align-items: center;
+    color: var(--color-secundario);
+    display: flex;
+    font-size: 0.8rem;
+    font-weight: 700;
+    gap: 0.5rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.45rem;
+    text-transform: uppercase;
+}
+
+.encabezado-laboratorios h2 {
+    border: 0;
+    display: block;
+    margin: 0 0 0.5rem;
+    padding: 0;
+}
+
+.encabezado-laboratorios > p:last-child {
+    color: #53636b;
+    max-width: 700px;
+}
+
+.rejilla-laboratorios {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+}
+
+.tarjeta-laboratorio {
+    background: #ffffff;
+    border: 1px solid #dce7e9;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 0 0 1.1rem;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.tarjeta-laboratorio:hover,
+.tarjeta-laboratorio:focus-within {
+    box-shadow: 0 10px 24px rgba(26, 95, 122, 0.13);
+    transform: translateY(-3px);
+}
+
+.tarjeta-laboratorio > i {
+    color: var(--color-primario);
+    font-size: 1.7rem;
+    margin: 1.1rem 1.25rem 0.55rem;
+}
+
+.imagen-laboratorio {
+    display: block;
+    height: 130px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.tarjeta-laboratorio h3 {
+    color: #203b48;
+    font-size: 1.08rem;
+    line-height: 1.35;
+    margin-left: 1.25rem;
+    margin-bottom: 0.55rem;
+    margin-right: 1.25rem;
+}
+
+.tarjeta-laboratorio p {
+    color: #58676e;
+    font-size: 0.93rem;
+    line-height: 1.55;
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+}
+
+.tarjeta-laboratorio a {
+    align-items: center;
+    color: var(--color-primario);
+    display: inline-flex;
+    font-size: 0.88rem;
+    font-weight: 700;
+    gap: 0.4rem;
+    margin-top: 0.9rem;
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+    text-decoration: none;
+}
+
+.tarjeta-laboratorio a:hover,
+.tarjeta-laboratorio a:focus-visible {
+    color: var(--color-secundario);
+    text-decoration: underline;
+}
+
+.sr-only {
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+@media (max-width: 650px) {
+    .barra-catalogo {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .busqueda-publicaciones {
+        max-width: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta-publicacion,
+    .tarjeta-laboratorio,
+    .filtro-publicaciones {
+        transition: none;
+    }
+
+    .portada-publicacion img {
+        transition: none;
+    }
+
+    .tarjeta-publicacion:hover .portada-publicacion img,
+    .tarjeta-publicacion:focus-within .portada-publicacion img {
+        transform: none;
+    }
+
+    .tarjeta-publicacion:hover,
+    .tarjeta-publicacion:focus-within,
+    .tarjeta-laboratorio:hover,
+    .tarjeta-laboratorio:focus-within {
+        transform: none;
+    }
+}

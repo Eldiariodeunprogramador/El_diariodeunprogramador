@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de publicaciones y libros sobre programación, tecnología y seguridad informática.">
+    <title>Publicaciones | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/publicaciones.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a href="servicios.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="portafolio.html"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Portafolio</a>
+        <a class="activo" href="publicaciones.html" aria-current="page"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Publicaciones</a>
+    </nav>
+
+    <main class="contenedor pagina-publicaciones">
+        <section class="encabezado-publicaciones" aria-labelledby="titulo-publicaciones">
+            <p class="etiqueta-publicaciones"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Biblioteca digital</p>
+            <h2 id="titulo-publicaciones">Ideas para leer, aprender y crear</h2>
+            <p>Explora artículos del diario y libros seleccionados sobre desarrollo de software, programación y tecnología.</p>
+        </section>
+
+        <section class="catalogo-publicaciones" aria-labelledby="titulo-catalogo">
+            <div class="barra-catalogo">
+                <h2 id="titulo-catalogo">La colección</h2>
+                <label class="busqueda-publicaciones">
+                    <span class="sr-only">Buscar en publicaciones y libros</span>
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input id="buscar-publicaciones" type="search" placeholder="Buscar por título, tema o autor" autocomplete="off">
+                </label>
+            </div>
+
+            <div class="filtros-publicaciones" role="group" aria-label="Filtrar por tipo">
+                <button class="filtro-publicaciones activo" type="button" data-filtro="todos" aria-pressed="true">Todo</button>
+                <button class="filtro-publicaciones" type="button" data-filtro="publicacion" aria-pressed="false">Publicaciones</button>
+                <button class="filtro-publicaciones" type="button" data-filtro="libro" aria-pressed="false">Libros</button>
+                <button class="filtro-publicaciones" type="button" data-filtro="investigacion" aria-pressed="false">Investigaciones</button>
+            </div>
+
+            <p class="resultado-publicaciones" id="resultado-publicaciones" aria-live="polite">19 recursos en la biblioteca</p>
+
+            <div class="rejilla-publicaciones" id="rejilla-publicaciones">
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="seguridad informática autenticación multifactor protección cuentas">
+                    <div class="portada-publicacion portada-seguridad" aria-hidden="true"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Seguridad</span>
+                        <h3>Autenticación multifactor: una capa extra de protección</h3>
+                        <p>Una guía introductoria para entender cómo la verificación en varios pasos ayuda a proteger tus cuentas.</p>
+                        <a class="enlace-publicacion" href="seguridad_informatica.html">Explorar seguridad informática <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="desarrollo software buenas prácticas código">
+                    <div class="portada-publicacion portada-codigo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-code"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Desarrollo</span>
+                        <h3>Del problema a una solución de software</h3>
+                        <p>Un recorrido por las ideas y etapas que convierten una necesidad en una solución digital.</p>
+                        <a class="enlace-publicacion" href="desarrollo_software.html">Leer sobre desarrollo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="bases de datos información estructura organización">
+                    <div class="portada-publicacion portada-datos" aria-hidden="true"><img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-database"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Bases de datos</span>
+                        <h3>Organizar la información con bases de datos</h3>
+                        <p>Conceptos esenciales para almacenar y consultar información de forma estructurada.</p>
+                        <a class="enlace-publicacion" href="bases_datos.html">Explorar bases de datos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="recuperación datos almacenamiento tecnología">
+                    <div class="portada-publicacion portada-recuperacion" aria-hidden="true"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-hard-drive"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Tecnología</span>
+                        <h3>Recuperación de datos y cuidado de la información</h3>
+                        <p>Conoce prácticas y conceptos relacionados con el almacenamiento y la recuperación de datos.</p>
+                        <a class="enlace-publicacion" href="recuperacion_de_datos.html">Leer sobre recuperación <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="clean code código limpio robert c martin programación">
+                    <div class="portada-publicacion portada-libro portada-clean" aria-hidden="true"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Buenas prácticas</span>
+                        <h3>Clean Code</h3>
+                        <p>Robert C. Martin presenta principios y ejemplos para escribir código más legible y fácil de mantener.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Robert C. Martin</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="the pragmatic programmer programador pragmático andrew hunt david thomas">
+                    <div class="portada-publicacion portada-libro portada-pragmatic" aria-hidden="true"><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-compass"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Desarrollo</span>
+                        <h3>The Pragmatic Programmer</h3>
+                        <p>Ideas y hábitos para afrontar problemas de programación y crecer como profesional del software.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Andrew Hunt y David Thomas</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="eloquent javascript javascript marijn haverbeke programación web">
+                    <div class="portada-publicacion portada-libro portada-javascript" aria-hidden="true"><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-brands fa-js"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Programación web</span>
+                        <h3>Eloquent JavaScript</h3>
+                        <p>Una introducción a JavaScript y a conceptos de programación mediante explicaciones y ejercicios.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Marijn Haverbeke</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="designing data-intensive applications martin kleppmann sistemas datos">
+                    <div class="portada-publicacion portada-libro portada-sistemas" aria-hidden="true"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Sistemas y datos</span>
+                        <h3>Designing Data-Intensive Applications</h3>
+                        <p>Un análisis de los principios detrás de sistemas que almacenan, procesan y distribuyen datos.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Martin Kleppmann</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="redacción investigación escritura académica metodología">
+                    <div class="portada-publicacion portada-escritura" aria-hidden="true"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-pen-nib"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Investigación</span>
+                        <h3>De la pregunta a una investigación bien planteada</h3>
+                        <p>Una introducción a la formulación de preguntas, la organización de fuentes y la comunicación de hallazgos.</p>
+                        <a class="enlace-publicacion" href="redaccion_investigacion.html">Explorar investigación <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="mantenimiento cuidado computador soporte técnico prevención">
+                    <div class="portada-publicacion portada-soporte" aria-hidden="true"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Soporte</span>
+                        <h3>Mantenimiento preventivo para tu computador</h3>
+                        <p>Buenas prácticas para cuidar el equipo, mantenerlo actualizado y reconocer cuándo pedir ayuda técnica.</p>
+                        <a class="enlace-publicacion" href="soporte_tecnicoComputadoras.html">Ver soporte para computadores <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="teléfono móvil dispositivos soporte cuidado">
+                    <div class="portada-publicacion portada-movil" aria-hidden="true"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Móviles</span>
+                        <h3>Cuida y aprovecha mejor tu teléfono móvil</h3>
+                        <p>Recomendaciones para el uso cotidiano, el cuidado del dispositivo y la protección de tu información.</p>
+                        <a class="enlace-publicacion" href="soporte_tecnicoMovil.html">Ver soporte para móviles <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="publicacion" data-busqueda="negociación internacional comunicación acuerdos tecnología">
+                    <div class="portada-publicacion portada-negocios" aria-hidden="true"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-handshake"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Artículo · Comunicación</span>
+                        <h3>Comunicación y acuerdos en un entorno global</h3>
+                        <p>Una mirada a la preparación, la escucha y el intercambio de valor en la negociación internacional.</p>
+                        <a class="enlace-publicacion" href="negociacionInternacional.html">Explorar negociación <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="structure interpretation computer programs sicp harold abelson gerald jay sussman programación">
+                    <div class="portada-publicacion portada-libro portada-sicp" aria-hidden="true"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-infinity"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Fundamentos</span>
+                        <h3>Structure and Interpretation of Computer Programs</h3>
+                        <p>Un texto clásico que explora ideas centrales de la programación y la construcción de programas.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Harold Abelson y Gerald Jay Sussman</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="computer networking top-down approach redes james kurose keith ross">
+                    <div class="portada-publicacion portada-libro portada-redes" aria-hidden="true"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Redes</span>
+                        <h3>Computer Networking: A Top-Down Approach</h3>
+                        <p>Un recorrido por las redes de computadoras que conecta los servicios de aplicación con sus fundamentos.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> James Kurose y Keith Ross</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="mythical man-month hombre-mes mítico frederick brooks gestión software">
+                    <div class="portada-publicacion portada-libro portada-mythical" aria-hidden="true"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-people-group"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Ingeniería de software</span>
+                        <h3>The Mythical Man-Month</h3>
+                        <p>Ensayos sobre planificación, comunicación y desafíos humanos en proyectos de software.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Frederick P. Brooks Jr.</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="libro" data-busqueda="introduction algorithms introducción algoritmos cormen leiseron rivest stein">
+                    <div class="portada-publicacion portada-libro portada-algoritmos" aria-hidden="true"><img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Libro · Algoritmos</span>
+                        <h3>Introduction to Algorithms</h3>
+                        <p>Una referencia amplia para estudiar algoritmos, estructuras y técnicas de análisis computacional.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-user-pen" aria-hidden="true"></i> Thomas H. Cormen y coautores</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="investigacion" data-busqueda="investigación autenticación multifactor experiencia usuarios seguridad cuentas">
+                    <div class="portada-publicacion portada-investigacion portada-identidad" aria-hidden="true"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-user-shield"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Investigación · Seguridad digital</span>
+                        <h3>Autenticación multifactor y experiencia de uso</h3>
+                        <p>Línea de estudio sobre cómo equilibrar la protección de cuentas con una experiencia de acceso clara.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-flask" aria-hidden="true"></i> Tema de exploración</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="investigacion" data-busqueda="investigación mantenibilidad software calidad código colaboración">
+                    <div class="portada-publicacion portada-investigacion portada-calidad" aria-hidden="true"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-code-branch"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Investigación · Desarrollo</span>
+                        <h3>Prácticas que favorecen la mantenibilidad del software</h3>
+                        <p>Exploración de documentación, pruebas y revisión de código como apoyo al trabajo colaborativo.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-flask" aria-hidden="true"></i> Tema de exploración</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-publicacion" data-tipo="investigacion" data-busqueda="investigación respaldo recuperación datos continuidad información">
+                    <div class="portada-publicacion portada-investigacion portada-respaldo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="" loading="lazy" decoding="async"><i class="fa-solid fa-box-archive"></i></div>
+                    <div class="contenido-publicacion">
+                        <span class="tipo-publicacion">Investigación · Gestión de datos</span>
+                        <h3>Hábitos de respaldo y recuperación de información</h3>
+                        <p>Una línea de análisis sobre estrategias de respaldo, verificación y recuperación ante incidentes cotidianos.</p>
+                        <span class="autor-publicacion"><i class="fa-solid fa-flask" aria-hidden="true"></i> Tema de exploración</span>
+                    </div>
+                </article>
+            </div>
+
+            <p class="sin-resultados" id="sin-resultados" hidden>No encontramos recursos con esa búsqueda. Prueba con otro término o filtro.</p>
+        </section>
+
+        <section class="zona-laboratorios" aria-labelledby="titulo-laboratorios">
+            <div class="encabezado-laboratorios">
+                <p class="etiqueta-laboratorios"><i class="fa-solid fa-flask" aria-hidden="true"></i> Espacio especial</p>
+                <h2 id="titulo-laboratorios">Laboratorios para aprender haciendo</h2>
+                <p>Un espacio para llevar los conceptos a la práctica mediante ejercicios guiados y proyectos propios.</p>
+            </div>
+            <div class="rejilla-laboratorios">
+                <article class="tarjeta-laboratorio">
+                    <img class="imagen-laboratorio" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+                    <i class="fa-solid fa-code" aria-hidden="true"></i>
+                    <h3>Laboratorio de desarrollo web</h3>
+                    <p>Practica estructura, estilos y comportamiento construyendo interfaces y pequeños proyectos web.</p>
+                    <a href="desarrollo_software.html">Ver desarrollo de software <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </article>
+                <article class="tarjeta-laboratorio">
+                    <img class="imagen-laboratorio" src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+                    <i class="fa-solid fa-database" aria-hidden="true"></i>
+                    <h3>Laboratorio de bases de datos</h3>
+                    <p>Explora cómo organizar información y diseñar soluciones para almacenar y consultar datos.</p>
+                    <a href="bases_datos.html">Ver bases de datos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </article>
+                <article class="tarjeta-laboratorio">
+                    <img class="imagen-laboratorio" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <h3>Laboratorio de seguridad y privacidad</h3>
+                    <p>Aprende conceptos de protección en equipos propios, entornos aislados o sistemas con autorización explícita.</p>
+                    <a href="seguridad_informatica.html">Ver seguridad informática <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+    <script src="js/publicaciones.js"></script>
+</body>
+</html>
