@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora productos de software y recursos de programación de ejemplo.">
+    <title>Tienda de código y software | El Diario de un Programador</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/tienda.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <img class="logo" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <div class="contenedor-header">
+            <h1>EL DIARIO DE UN PROGRAMADOR</h1>
+            <p class="subtitulo">UN MAGAZINE DIFERENTE</p>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Menú principal">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+        <a href="acerca.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Acerca de</a>
+        <a href="servicios.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Servicios</a>
+        <a href="portafolio.html"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Portafolio</a>
+        <a href="publicaciones.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Publicaciones</a>
+        <a class="activo" href="tienda.html" aria-current="page"><i class="fa-solid fa-store" aria-hidden="true"></i> Tienda de códigos</a>
+    </nav>
+
+    <main class="contenedor pagina-tienda">
+        <section class="hero-tienda" aria-labelledby="titulo-tienda">
+            <div class="contenido-hero-tienda">
+                <p class="etiqueta-tienda"><i class="fa-solid fa-code" aria-hidden="true"></i> Tienda digital</p>
+                <h2 id="titulo-tienda">Ideas que se convierten en software</h2>
+                <p>Explora plantillas, aplicaciones y herramientas de ejemplo creadas para inspirar tus próximos proyectos.</p>
+                <span class="aviso-tienda"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Catálogo de demostración: no se realizan cobros.</span>
+            </div>
+            <div class="ilustracion-hero" aria-hidden="true">
+                <i class="fa-solid fa-laptop-code"></i>
+                <span>&lt; código creativo /&gt;</span>
+            </div>
+        </section>
+
+        <div class="encabezado-catalogo">
+            <div>
+                <p class="eyebrow-tienda">Selección para desarrolladores</p>
+                <h2>Productos de ejemplo</h2>
+            </div>
+            <label class="busqueda-tienda">
+                <span class="sr-only">Buscar productos</span>
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input id="buscar-productos" type="search" placeholder="Buscar por nombre o lenguaje" autocomplete="off">
+            </label>
+        </div>
+
+        <div class="catalogo-layout">
+            <section class="catalogo-tienda" aria-label="Catálogo de productos">
+                <div class="filtros-tienda">
+                    <label>
+                        <span>Tipo de producto</span>
+                        <select id="filtro-categoria">
+                            <option value="todos">Todos los tipos</option>
+                            <option value="plantilla">Plantillas</option>
+                            <option value="software">Software</option>
+                            <option value="script">Scripts y recursos</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Lenguaje</span>
+                        <select id="filtro-lenguaje">
+                            <option value="todos">Todos los lenguajes</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="typescript">TypeScript</option>
+                            <option value="python">Python</option>
+                            <option value="php">PHP</option>
+                            <option value="java">Java</option>
+                            <option value="kotlin">Kotlin</option>
+                            <option value="swift">Swift</option>
+                            <option value="powershell">PowerShell</option>
+                        </select>
+                    </label>
+                    <p class="conteo-tienda" id="conteo-productos" aria-live="polite">14 productos</p>
+                </div>
+
+                <div class="productos-grid" id="productos-grid">
+                    <article class="producto-tienda" data-producto-id="plantilla-portafolio" data-categoria="plantilla" data-lenguajes="html css javascript" data-precio="24900" data-busqueda="plantilla portafolio personal desarrollador web html css javascript">
+                        <div class="arte-producto arte-portafolio" aria-hidden="true"><i class="fa-solid fa-id-card"></i><span>CREA · MUESTRA · CRECE</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Plantilla web</span>
+                            <h3>Portafolio para desarrolladores</h3>
+                            <p>Una base adaptable para presentar proyectos, habilidades y datos de contacto en un solo sitio.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> HTML, CSS y JavaScript</p>
+                            <div class="pie-producto"><strong>$24.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="landing-negocio" data-categoria="plantilla" data-lenguajes="html css javascript" data-precio="29900" data-busqueda="landing page negocio emprendimiento plantilla html css javascript">
+                        <div class="arte-producto arte-landing" aria-hidden="true"><i class="fa-solid fa-window-maximize"></i><span>UNA IDEA · UNA PÁGINA</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Plantilla web</span>
+                            <h3>Landing page para negocios</h3>
+                            <p>Diseño inicial para presentar un servicio, destacar beneficios y orientar a tus visitantes.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> HTML, CSS y JavaScript</p>
+                            <div class="pie-producto"><strong>$29.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="sitio-restaurante" data-categoria="plantilla" data-lenguajes="html css javascript" data-precio="79900" data-busqueda="restaurante menú digital carta platos reservas pedidos sitio web html css javascript">
+                        <div class="arte-producto arte-restaurante" aria-hidden="true"><i class="fa-solid fa-utensils"></i><span>SABOR DIGITAL</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Sitio web para restaurante</span>
+                            <h3>Menú digital y página de restaurante</h3>
+                            <p>Proyecto de ejemplo con carta de platos, horarios, ubicación y acceso rápido para consultas o reservas.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> HTML, CSS y JavaScript</p>
+                            <div class="pie-producto"><strong>$79.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="restaurante-pro" data-categoria="software" data-lenguajes="pendiente" data-precio="4900000" data-busqueda="restaurante pro software restaurantes 23 módulos mesas facturación pedidos gestión">
+                        <div class="arte-producto arte-restaurante-pro" aria-hidden="true"><i class="fa-solid fa-store"></i><span>23 MÓDULOS · UN SOLO SISTEMA</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Software listo · Restaurante</span>
+                            <h3>Restaurante Pro</h3>
+                            <p>Sistema listo con cerca de 23 módulos, incluidos gestión de mesas y facturación, además de otros procesos operativos del restaurante.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Lenguaje y tecnología: por confirmar</p>
+                            <small class="nota-precio-producto">Precio sugerido de licencia inicial por establecimiento; instalación y soporte se cotizan aparte.</small>
+                            <div class="pie-producto"><strong>$4.900.000 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="gestor-tareas" data-categoria="software" data-lenguajes="typescript javascript" data-precio="69900" data-busqueda="gestor tareas kanban productividad react typescript javascript">
+                        <div class="arte-producto arte-tareas" aria-hidden="true"><i class="fa-solid fa-list-check"></i><span>PLANEA · AVANZA</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Aplicación web</span>
+                            <h3>Gestor de tareas Kanban</h3>
+                            <p>Ejemplo de tablero para organizar pendientes, prioridades y estados de trabajo.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> TypeScript y JavaScript</p>
+                            <div class="pie-producto"><strong>$69.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="inventario" data-categoria="software" data-lenguajes="python" data-precio="89900" data-busqueda="inventario productos panel administración python django">
+                        <div class="arte-producto arte-inventario" aria-hidden="true"><i class="fa-solid fa-boxes-stacked"></i><span>TODO EN ORDEN</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Sistema de gestión</span>
+                            <h3>Control de inventario</h3>
+                            <p>Prototipo para registrar productos, consultar existencias y revisar movimientos básicos.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Python y Django</p>
+                            <div class="pie-producto"><strong>$89.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="tienda-online" data-categoria="software" data-lenguajes="javascript" data-precio="119900" data-busqueda="tienda en línea ecommerce carrito catálogo javascript node">
+                        <div class="arte-producto arte-ecommerce" aria-hidden="true"><i class="fa-solid fa-bag-shopping"></i><span>LISTO PARA EXPLORAR</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Aplicación web</span>
+                            <h3>Base para tienda en línea</h3>
+                            <p>Catálogo de ejemplo con fichas de productos y flujo de carrito para prototipos.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> JavaScript y Node.js</p>
+                            <div class="pie-producto"><strong>$119.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="crm-clientes" data-categoria="software" data-lenguajes="php" data-precio="89900" data-busqueda="crm clientes contactos seguimiento php mysql">
+                        <div class="arte-producto arte-crm" aria-hidden="true"><i class="fa-solid fa-address-book"></i><span>RELACIONES QUE CUENTAN</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Sistema de gestión</span>
+                            <h3>Panel básico de clientes</h3>
+                            <p>Ejemplo de panel para organizar contactos y dar seguimiento a interacciones.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> PHP y MySQL</p>
+                            <div class="pie-producto"><strong>$89.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="reservas-java" data-categoria="software" data-lenguajes="java" data-precio="99900" data-busqueda="reservas citas agenda turnos java spring">
+                        <div class="arte-producto arte-reservas" aria-hidden="true"><i class="fa-solid fa-calendar-check"></i><span>TIEMPO BIEN ORGANIZADO</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Aplicación de escritorio</span>
+                            <h3>Agenda de reservas</h3>
+                            <p>Modelo de aplicación para gestionar citas, horarios disponibles y reservas.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Java</p>
+                            <div class="pie-producto"><strong>$99.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="finanzas-personales" data-categoria="software" data-lenguajes="python" data-precio="49900" data-busqueda="finanzas personales presupuesto gastos python flask">
+                        <div class="arte-producto arte-finanzas" aria-hidden="true"><i class="fa-solid fa-chart-pie"></i><span>CLARIDAD PARA TUS METAS</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Aplicación web</span>
+                            <h3>Registro de finanzas personales</h3>
+                            <p>Prototipo sencillo para clasificar ingresos y gastos y visualizar un presupuesto.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Python y Flask</p>
+                            <div class="pie-producto"><strong>$49.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="notas-android" data-categoria="software" data-lenguajes="kotlin" data-precio="49900" data-busqueda="notas android móvil kotlin aplicación">
+                        <div class="arte-producto arte-android" aria-hidden="true"><i class="fa-solid fa-mobile-screen-button"></i><span>TUS IDEAS CONTIGO</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Aplicación móvil</span>
+                            <h3>Bloc de notas para Android</h3>
+                            <p>Interfaz de ejemplo para crear, consultar y organizar notas desde el móvil.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Kotlin</p>
+                            <div class="pie-producto"><strong>$49.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="habitos-ios" data-categoria="software" data-lenguajes="swift" data-precio="59900" data-busqueda="hábitos ios swift aplicación móvil rutina">
+                        <div class="arte-producto arte-ios" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i><span>PEQUEÑOS PASOS</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Aplicación móvil</span>
+                            <h3>Seguimiento de hábitos</h3>
+                            <p>Propuesta de interfaz para registrar rutinas y visualizar avances diarios.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Swift</p>
+                            <div class="pie-producto"><strong>$59.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="analisis-datos" data-categoria="script" data-lenguajes="python" data-precio="39900" data-busqueda="análisis datos reporte csv python pandas">
+                        <div class="arte-producto arte-datos" aria-hidden="true"><i class="fa-solid fa-chart-line"></i><span>DATOS CON PROPÓSITO</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Recurso de análisis</span>
+                            <h3>Kit de análisis de datos</h3>
+                            <p>Ejemplo de cuaderno de trabajo para explorar datos y preparar resúmenes visuales.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> Python y Pandas</p>
+                            <div class="pie-producto"><strong>$39.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+
+                    <article class="producto-tienda" data-producto-id="respaldo-archivos" data-categoria="script" data-lenguajes="powershell" data-precio="29900" data-busqueda="respaldo archivos automatización powershell copias seguridad">
+                        <div class="arte-producto arte-respaldo" aria-hidden="true"><i class="fa-solid fa-box-archive"></i><span>RESPALDOS MÁS SIMPLES</span></div>
+                        <div class="contenido-producto">
+                            <span class="categoria-producto">Script de automatización</span>
+                            <h3>Organizador de copias de seguridad</h3>
+                            <p>Concepto de herramienta para ordenar archivos de respaldo y facilitar tareas repetitivas.</p>
+                            <p class="lenguajes-producto"><i class="fa-solid fa-code" aria-hidden="true"></i> PowerShell</p>
+                            <div class="pie-producto"><strong>$29.900 COP</strong><a class="boton-consulta-whatsapp" href="https://wa.me/573104905417" target="_blank" rel="noopener noreferrer" data-whatsapp-producto><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a></div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="sin-productos" id="sin-productos" hidden>No encontramos productos. Ajusta la búsqueda o los filtros para ver más opciones.</p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="img/logo.jpeg" alt="Logo de Leonel Alberto Ospina">
+        <p>El diario de un programador · Todos los derechos reservados · Medellín, Colombia</p>
+    </footer>
+    <script src="js/tienda.js"></script>
+    <script src="js/whatsapp.js"></script>
+</body>
+</body>
+</html>
